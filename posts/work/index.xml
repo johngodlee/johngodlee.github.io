@@ -6,7 +6,24 @@
     <description>Recent content in Work on John L. Godlee</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-gb</language>
-    <lastBuildDate>2026-09-18T00:00:00+0000</lastBuildDate><atom:link href="http://johngodlee.xyz/posts/work/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>2026-12-07T00:00:00+0000</lastBuildDate><atom:link href="http://johngodlee.xyz/posts/work/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Web-app to compare UK temperature with historic data</title>
+      <link>http://johngodlee.xyz/posts/work/2026-12-07-uk_temp_app/</link>
+      <pubDate>2026-12-07T00:00:00+0000</pubDate>
+      
+      <guid>http://johngodlee.xyz/posts/work/2026-12-07-uk_temp_app/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://johngodlee.xyz/posts/work/2019-06-05-hot-map&#34;&gt;A long time ago&lt;/a&gt;
+ I had an idea for a web app to track temperature anomalies in the UK, showing how much hotter or colder a given day is compared with the same day of the year in previous years.&lt;/p&gt;
+&lt;p&gt;I used AI to help create the app, which shades 0.25° grid cells across the extent of the UK by today&amp;rsquo;s daily mean temperature minus the historic average for the same date. Clicking a cell opens a bar chart comparing today with the same date in previous years.&lt;/p&gt;
+&lt;p&gt;The historic data comes from the &lt;a href=&#34;https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels&#34; target=&#34;_blank&#34;&gt;ERA5 reanalysis&lt;/a&gt;
+, and today&amp;rsquo;s weather comes from the &lt;a href=&#34;https://open-meteo.com/&#34; target=&#34;_blank&#34;&gt;Open-Meteo&lt;/a&gt;
+ forecast API.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;http://johngodlee.xyz/pages/uk_temp_app/&#34;&gt;UK temperature anomaly app&lt;/a&gt;
+&lt;/p&gt;
+</description>
+    </item>
+    
     <item>
       <title>Reconciling missing stems with apparent recruits in multi-census tree inventory data</title>
       <link>http://johngodlee.xyz/posts/work/2026-09-18-ghost_stems/</link>
@@ -4471,64 +4488,6 @@ Matching string:        Philenoptera sp.
 &lt;p&gt;I think that for multi-stemmed trees you will also be able to say that the tree is resprouting if all stems have &lt;code&gt;stem_status&lt;/code&gt; &amp;ldquo;r&amp;rdquo;.&lt;/p&gt;
 &lt;p&gt;I think that if the multi-stemmed tree has some stems with &lt;code&gt;stem_status&lt;/code&gt; &amp;ldquo;r&amp;rdquo; and some &amp;ldquo;a&amp;rdquo;, then it is unclear if the tree has resprouted or is just multi-stemmed.&lt;/p&gt;
 &lt;p&gt;I hope that helps to decide whether &lt;code&gt;stem_status&lt;/code&gt; can be used to imply resprouting. Personally I think it can. Even if &lt;code&gt;stem_status&lt;/code&gt; &amp;ldquo;r&amp;rdquo; doesn&amp;rsquo;t always map perfectly to functional definitions of resprouting, it correlates pretty strongly.&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
-      <title>Definitions of drylands</title>
-      <link>http://johngodlee.xyz/posts/work/2024-03-15-drylands/</link>
-      <pubDate>2024-03-15T00:00:00+0000</pubDate>
-      
-      <guid>http://johngodlee.xyz/posts/work/2024-03-15-drylands/</guid>
-      <description>&lt;p&gt;I&amp;rsquo;ve read a few papers that refer to &amp;ldquo;drylands&amp;rdquo; and &amp;ldquo;semi-arid&amp;rdquo; ecosystems, and I became interested in the definitions of these terms, so here I&amp;rsquo;ve gathered together some notes on my reading, with the aim of tracing back the definitions through the literature.&lt;/p&gt;
-&lt;p&gt;Ahlstrom et al. (2015) is a DGVM modelling study that looks at the contribution of different regional terrestrial ecosystem types to the temporal trend and temporal variability of the global land carbon sink. They find that &amp;ldquo;semi-arid&amp;rdquo; ecosystems dominate the trend and inter-annual variability of the sink, with these temporal variations being strongly associated with inter-annual variation in precipitation. They define semi-arid ecosystems alongside five other land cover classes: tropical forest, extra-tropical forest, tundra and arctic shrubland, grassland and agriculture, and barren (sparsely vegetated). First they divide into forest, savanna and shrublands, and grasslands and croplands using the MODIS land cover classification (MCD12C1 type 3). They then divide the savanna and shrubland class into two based on latitude. Below 45N they class as semi-arid, and above 45N they class as tundra and arctic shrubland. Below is their map of land cover classes. Tropical forests in light green, extra-tropical forests in dark green, semi-arid in orange, tundra and arctic shrubland in grey, grassland and cops in blue, barren in white.&lt;/p&gt;
-&lt;figure&gt;&lt;a href=&#34;http://johngodlee.xyz/img_full/drylands/ahlstrom_map.png&#34;&gt;&lt;img
-          alt=&#34;Map of land cover classes as defined by Ahlstom et al. (2015).&#34;
-          title=&#34;Map of land cover classes as defined by Ahlstom et al. (2015).&#34;src=&#34;http://johngodlee.xyz/img/drylands/ahlstrom_map.png&#34; 
-      /&gt;&lt;/a&gt;&lt;/figure&gt;
-
-
-&lt;p&gt;MacBean et al. (2021) can be seen in a way as a follow up to Ahlstrom et al. (2015). They use the same DGVM model ensemble (TRENDY v7) to evaluate the suitability of these models in modelling carbon dynamics in semi-arid systems. They find that all models under-estimate both the mean annual C uptake/release, as well as the magnitude of NEE IAV, and that the sensitivity and timing of ecosystem C uptake to plant available moisture was the issue, where models under-estimated the response of GPP to water availability during the wet season. MacBean et al. assert that drylands &amp;ldquo;cover more than 40% of the world surface&amp;rdquo;. For this statistic they cite Schimel (2010).&lt;/p&gt;
-&lt;p&gt;Schimel (2010) actually says that drylands cover about 45% of the Earth&amp;rsquo;s land surface, but they don&amp;rsquo;t cite this statistic or show their working. Schimel (2010) is itself a cover piece for Rotenberg and Yakir (2010), which appears in the same issue of &lt;em&gt;Science&lt;/em&gt;, so I guess they are implicitly referencing that article.&lt;/p&gt;
-&lt;p&gt;Rotenberg and Yakir (2010) quote that semi-arid regions cover 2.4 billion ha, ~17.7% of total land surface area, and for this statistic they cite (Lal 2004). Rotenberg and Yakir (2010) is a study of one particular semi-arid pine forest in southern Israel called Yatir, whee there is a flux tower. They measured fluxes of CO2, water vapour and photosynthetic activity.&lt;/p&gt;
-&lt;p&gt;Lal (2004) defines drylands as regions in which the ratio of total annual precipitation (P) to potential evapotranspiration (PET) (Aridity Index, P:PET), ranges from 0.05 to 0.65. They say these regions cover 6.15 billion ha, 47.2% of earth&amp;rsquo;s land area. Lal (2004) is sort of a review article on the importance of dryland ecosystems in the carbon cycle.&lt;/p&gt;
-&lt;p&gt;The aridity index values and classifications quoted in Lal (2004) come from UNEP (Middleton and Thomas 1997), the World Atlas of Desertification, 2nd edition, specifically pages 5-7. In this they define multiple aridity zones bounded by the Aridity Index P:PET:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Humid &amp;gt;0.65&lt;/li&gt;
-&lt;li&gt;Dry sub-humid 0.5-0.65&lt;/li&gt;
-&lt;li&gt;Semi-arid 0.2-0.5&lt;/li&gt;
-&lt;li&gt;Arid 0.05-0.2&lt;/li&gt;
-&lt;li&gt;Hyper-arid &amp;lt;0.05&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;In this chapter, Middleton and Thomas say that their classification comes fom an earlier iteration used in the UNSECO (1977) map of aridity. The boundaries between arid and hyper-arid zones, and dry sub-humid and humid zones were changed for the 1997 map, after they found that PET was being under- and over-estimated in very dry and moist climates, respectively. They also introduced a separate cold and mountains zone, acknowledging that while these areas may be arid, they present a different range of environmental issues than warm dryland environments.&lt;/p&gt;
-&lt;p&gt;Heathcote (1983), in The Arid Lands: Their Use and Abuse, observes that the UNSECO (1977) map is very similar to the map of Meigs (1953), which was also prepared for UNESCO for their extended project on drylands, which ran between 1951 and 1964. The maps in Meigs (1953) use a different aridity index to UNESCO (1977). Meigs uses the Thornthwaite (1948) climate classification, which uses an aridity index of &lt;code&gt;100(d/n)&lt;/code&gt;, where &lt;code&gt;d&lt;/code&gt; is the sum of monthly differences between P and PET for those months when the average precipitation is less than the average evapotranspiration, and &lt;code&gt;n&lt;/code&gt; is the sum of monthly values of PET for the deficient months. Grove et al. (1977) shows that Meigs&amp;rsquo; definition of extremely arid lands aligns well with areas receiving less than 25 mm annual rainfall or at least 12 consecutive months without rainfall, arid as 25-200 mm, semi-arid as 200-500 mm.&lt;/p&gt;
-&lt;figure&gt;&lt;a href=&#34;http://johngodlee.xyz/img_full/drylands/meigs.png&#34;&gt;&lt;img
-          alt=&#34;World map showing Meigs&amp;#39; classification of arid lands.&#34;
-          title=&#34;World map showing Meigs&amp;#39; classification of arid lands.&#34;src=&#34;http://johngodlee.xyz/img/drylands/meigs.png&#34; 
-      /&gt;&lt;/a&gt;&lt;/figure&gt;
-
-
-&lt;p&gt;The Köppen-Geiger climate classification (Köppen 1884, Peel et al. 2007) uses a mixture of temperature and precipitation thresholds to define arid areas, as well as tropical, temperate, cold and polar, with subgroups. Ahlstrom et al. (2015) reference the Köppen-Geiger classification in their classification of tropical and extra-tropical forests, but they don&amp;rsquo;t use it to classify semi-arid regions. In the Köppen-Geiger classification, arid areas are defined as areas where mean annual precipitation (MAP) is less than 10x a key precipitation threshold. The precipitation threshold is 2x mean annual temperature (MAT) if 70% or more of MAP occurs in the cooler six months of the year, 2xMAT+28 if 70% or more of MAP occurs in the warmer six months of the year, or otherwise 2xMAT+14.&lt;/p&gt;
-&lt;figure&gt;&lt;a href=&#34;http://johngodlee.xyz/img_full/drylands/koppen_africa.png&#34;&gt;&lt;img
-          alt=&#34;The Köppen-Geiger classification for Africa, from Peel et al. 2007.&#34;
-          title=&#34;The Köppen-Geiger classification for Africa, from Peel et al. 2007.&#34;src=&#34;http://johngodlee.xyz/img/drylands/koppen_africa.png&#34; 
-      /&gt;&lt;/a&gt;&lt;/figure&gt;
-
-
-&lt;p&gt;The FAO defines arid zones as those areas where the length of the growing period is less than 180 days (FAO 2000); this includes regions classified climatically as arid, semi-arid and dry sub-humid (from Gaur 2018).&lt;/p&gt;
-&lt;p&gt;The Holdridge life zones (Holdrige 1947, 1967), determine semi-arid regions as having an aridity index P:PET value less than approximately 0.5.&lt;/p&gt;
-&lt;figure&gt;&lt;a href=&#34;http://johngodlee.xyz/img_full/drylands/holdridge.png&#34;&gt;&lt;img
-          alt=&#34;Holdridge Life Zones.&#34;
-          title=&#34;Holdridge Life Zones.&#34;src=&#34;http://johngodlee.xyz/img/drylands/holdridge.png&#34; 
-      /&gt;&lt;/a&gt;&lt;/figure&gt;
-
-
-&lt;h2 id=&#34;other-definitions-in-the-literature&#34;&gt;Other definitions in the literature&lt;/h2&gt;
-&lt;p&gt;Here I am compiling a list opportunistically of other definitions of drylands and semi-arid ecosystems, as I encounter them in the literature.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1111/gcb.16914&#34; target=&#34;_blank&#34;&gt;Kindt (2023)&lt;/a&gt;
- - &amp;ldquo;Dryland locations were defined by a CMI &amp;lt; -0.35&amp;rdquo;, where CMI is the Climatic Moisture Index, aka the aridity index P:PET as used by Middleton and Thomas (1997).&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1038/s41558-022-01499-y&#34; target=&#34;_blank&#34;&gt;Wang et al. (2022)&lt;/a&gt;
- - &amp;ldquo;Drylands are commonly defined as regions where precipitation is substantially smaller than atmospheric water demand (as quantified by potential evapotranspiration, PET). They are the largest biome on Earth (Schimel 2010), covering about 40% of the terrestrial land surface&amp;rdquo;&lt;/p&gt;
 </description>
     </item>
     

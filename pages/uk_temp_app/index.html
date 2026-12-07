@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK temperature today vs the past</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css?v=12">
+</head>
+<body>
+  <div id="demo-banner" hidden>Demo data: the history is synthetic. Run <code>pipeline/build_history.py</code> for real ERA5 data.</div>
+  <header>
+    <div class="title-row">
+      <h1 id="title">&nbsp;</h1>
+      <button id="help-btn" type="button" aria-label="How this map is made" title="How this map is made">?</button>
+    </div>
+    <p id="subtitle">Loading…</p>
+  </header>
+  <main>
+    <section id="map-col">
+      <div id="map"></div>
+      <div id="legend">
+        <svg id="legend-svg"></svg>
+      </div>
+    </section>
+    <aside id="chart-col">
+      <div id="chart-head">
+        <h2>Pick a place</h2>
+        <p class="hint">Click anywhere on the UK to compare today's temperature there with the same day in every past year.</p>
+      </div>
+      <div id="chart"></div>
+    </aside>
+  </main>
+  <footer id="source"></footer>
+  <div id="tooltip" hidden></div>
+  <dialog id="methods" aria-labelledby="methods-title">
+    <div class="methods-inner">
+      <button class="close" type="button" aria-label="Close">&times;</button>
+      <h2 id="methods-title">How this map is made</h2>
+      <div id="methods-body"></div>
+    </div>
+  </dialog>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="app.js?v=14"></script>
+</body>
+</html>
